@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "login": "SomethingRD",
+  "seed": "#404040",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "wave",
+    "buttons",
+    "projects",
+    "stats",
+    "streak"
+  ],
+  "hidden": [
+    "streak",
+    "stats",
+    "projects"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "doing random bullshit",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux (CachyOS)"
+      },
+      {
+        "icon": "brand:html5",
+        "label": "HTML"
+      },
+      {
+        "icon": "pets",
+        "label": "meow~"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Designer (not really a developer)"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly frontend (because i only know how to design)"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design and Liquid (Gl)ass"
+      },
+      {
+        "icon": "brand:svelte",
+        "label": "i do not know how to get SvelteKit working (i never knew, it just gives me random errors)"
+      },
+      {
+        "icon": "pets",
+        "label": "nya~"
+      },
+      {
+        "icon": "photo_camera",
+        "label": "maybe a photographer but im not sure abt that"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:claude",
+            "label": "Claude"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "old-site",
+      "Cool-Backgrounds",
+      "RD-idk",
+      "SomethingRD.github.io"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/X5gBGsmqk6"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://tiktok.com/@somethingrd"
+      }
+    ],
+    "variant": "chip",
+    "fill": "outlined",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://SomethingRD.github.io",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
