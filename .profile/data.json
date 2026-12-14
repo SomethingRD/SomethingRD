@@ -1,7 +1,7 @@
 {
- "key": "dc55f20",
+ "key": "4b1dd4fa",
  "stars": 3,
- "contributions": 24,
+ "contributions": 18,
  "repos": 9,
  "followers": 2,
  "languages": [
@@ -97,9 +97,13 @@
    {
     "c": 4,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
