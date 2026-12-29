@@ -1,5 +1,5 @@
 {
- "key": "56540a2",
+ "key": "cd3d6481",
  "stars": 3,
  "contributions": 18,
  "repos": 10,
@@ -102,9 +102,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
